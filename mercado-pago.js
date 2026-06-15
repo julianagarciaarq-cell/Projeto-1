@@ -1,2 +1,3 @@
 const m = "mercado pago"
-Console.log(m)
+const p = "pagamento"
+Console.log(m, p)
